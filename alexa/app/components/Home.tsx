@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import type React from "react";
 import Image from "next/image";
 import { Bricolage_Grotesque, IBM_Plex_Sans } from "next/font/google";
+import Portf from "../../public/images/Portf.jpg";
+
 
 export const metadata: Metadata = {
   title: "Alexander Nyaga | Software & Data Engineer",
@@ -21,9 +23,6 @@ const EMAIL = "alexanders7sg@gmail.com";
 const PHONE_DISPLAY = "+254 796097131";
 const PHONE_LINK = "+254796097131";
 const GITHUB = "https://github.com/alexander784";
-const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent(
-  "I'd like to build something with you"
-)}`;
 
 const focus =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2BD4B0]";
@@ -75,36 +74,26 @@ export default function Welcome() {
     <main className={`${body.className} min-h-screen bg-green-50 text-black`}>
       <div className="mx-auto grid max-w-5xl items-start gap-14 px-6 pt-8 pb-16 md:grid-cols-[1fr_auto] md:pt-12 md:pb-28">
         <div>
-<p className="text-base text-black/60">
-  Software &amp; Data
-</p>
+          <p className="text-base text-black/60">Software &amp; Data</p>
 
-<h1
-  className={`${display.className} mt-6 max-w-2xl text-4xl font-medium leading-tight tracking-tight text-black md:text-5xl`}
->
-  Building systems that work and products that last.
-</h1>
+          <h1
+            className={`${display.className} mt-6 max-w-2xl text-4xl font-medium leading-tight tracking-tight text-black md:text-5xl`}
+          >
+            Building systems that work and products that last.
+          </h1>
 
-<p className="mt-6 max-w-xl text-lg leading-relaxed text-black/80">
-  I&apos;m Alexander, a software and data engineer. I design and build{" "}
-  <span className="text-teal-700">
-    backends, APIs and data pipelines
-  </span>{" "}
-  that handle real customers, real payments and real data, and keep
-  running long after launch.
-</p>
-
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-black/80">
+            I&apos;m Alexander, a software and data engineer. I design and build{" "}
+            <span className="text-teal-700">
+              backends, APIs and data pipelines
+            </span>{" "}
+            that handle real customers, real payments and real data, and keep
+            running long after launch.
+          </p>
         </div>
 
         <div className="flex flex-col items-center text-center">
-          <Image
-            src="/images/Portf.jpg"
-            alt="Alexander Nyaga"
-            width={288}
-            height={288}
-            priority
-            className="h-56 w-56 rounded-full object-cover md:h-72 md:w-72"
-          />
+          <Image src={Portf} alt="Alexander Nyaga" width={320} priority />
 
           <ul className="mt-6 space-y-3 text-base text-black/70">
             <li>

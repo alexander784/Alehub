@@ -3,25 +3,6 @@ import React from "react"
 const experience = [
 
   {
-    role: "Fullstack Developer",
-    company: "Truck Tech Investments",
-    period: "2025 – 2026",
-    desc: [
-      "Developed a responsive e-commerce platform using Next.js, Django, PostgreSQL, and AWS.",
-      "Supported online payments, inventory management, and order processing for 1,000+ products.",
-    ],
-  },
-  {
-    role: "Data Analyst",
-    company: "LuxDev HQ",
-    period: "2025 – 2026",
-    desc: [
-      "Translated business questions into data-driven insights, presenting findings to non-technical teams to support decision-making",
-      "Designed and maintained ETL pipelines to extract, clean, and transform data from multiple sources into analysis-ready datasets, improving data reliability and reducing manual processing time",
-      "Developed interactive dashboards and visualizations using Power BI and Tableau, enabling stakeholders to explore data and monitor key performance indicators in real-time",
-    ],
-  },
-  {
     role: "Software Developer",
     company: "Buntu labs",
     period: "08-12-2024 – 01-03-2025",
@@ -32,6 +13,27 @@ const experience = [
       "Built appointment booking, consultation, and Q&A flows.",
     ],
   },
+
+  {
+    role: "Fullstack Developer",
+    company: "Truck Tech Investments",
+    period: "06-07-2026 – 01-09-2026",
+    desc: [
+      "Developed a responsive e-commerce platform using Next.js, Django, PostgreSQL, and AWS.",
+      "Supported online payments, inventory management, and order processing for 1,000+ products.",
+    ],
+  },
+  {
+    role: "Data Analyst",
+    company: "LuxDev HQ",
+    period: "06-07-2025 – 01-09-2025",
+    desc: [
+      "Translated business questions into data-driven insights, presenting findings to non-technical teams to support decision-making",
+      "Designed and maintained ETL pipelines to extract, clean, and transform data from multiple sources into analysis-ready datasets, improving data reliability and reducing manual processing time",
+      "Developed interactive dashboards and visualizations using Power BI and Tableau, enabling stakeholders to explore data and monitor key performance indicators in real-time",
+    ],
+  },
+  
   
 ]
 
